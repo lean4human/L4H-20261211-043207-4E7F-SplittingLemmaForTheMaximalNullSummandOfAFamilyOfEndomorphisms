@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-043207-4E7F-SplittingLemmaForTheMaximalNullSummandOfAFamilyOfEndomorphisms",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be any field, $W$ a finite-dimensional $k$-vector space, and $(A_s)_{s\\in F}$ a finite (possibly empty) family of endomorphisms of $W$. A subspace is invariant if every $A_s$ maps it into itself. Put $K=\\bigcap_s\\ker A_s$, $I=\\sum_s \\operatorname{im}A_s$, $R=\\sum_s\\operatorname{rank}A_s$. For an invariant subspace $P$, let $\\mu(P)$ be the largest dimension of an invariant summand $L$ of $P$ (i.e. $P=L\\oplus U$ with $L,U$ invariant) on which all $A_s$ act as zero. Then: (i) there is an invariant decomposition $W=L\\oplus U$ with $L\\subseteq K$, $I\\subseteq U$ and $\\mu(W)=\\dim L$; (ii) $\\mu(W)=\\dim K-\\dim(K\\cap I)$; (iii) $\\mu(W)\\ge\\dim W-2R$; (iv) $\\mu$ is additive: if $W=\\bigoplus_j P_j$ is a finite decomposition into invariant subspaces then $\\mu(W)=\\sum_j\\mu(P_j)$; (v) for every decomposition of $W$ into indecomposable invariant subspaces, $\\mu(W)$ equals the number of summands that are copies of $Z$, i.e. one-dimensional with all $A_s$ acting as zero.",
+          "title": "Splitting lemma for the maximal null summand of a family of endomorphisms",
+          "value": "For tensor powers of a representation of a semigroup acting singularly, one wants to know how much of the module is the trivial 'null' module. This lemma reduces that question to a purely linear-algebraic count that depends only on kernels and images, and it is the engine of the whole paper.\n\nThe proof chooses, inside the common kernel of the operators, a complement of its intersection with the sum of their images to form the zero-action summand, and a complementary subspace containing the sum of the images, so that the whole space is the invariant direct sum of the two with zero action on the first. Maximality of the dimension of the zero-action summand is shown by comparing with any zero-action summand, which gives the formula: the dimension of the common kernel minus the dimension of its intersection with the sum of the images. The lower bound given by the dimension of the space minus twice the sum of the ranks follows since the common kernel has dimension at least the dimension of the space minus the sum of the ranks, and its intersection with the sum of the images has dimension at most the sum of the ranks. Additivity and the count of copies of the null module follow from the formula."
+        },
+        "zh": {
+          "statement": "设 $k$ 为任意域，$W$ 为有限维 $k$-向量空间，$(A_s)_{s\\in F}$ 为 $W$ 的一族有限（可为空）自同态。若每个 $A_s$ 都把子空间映入自身，则称其为不变子空间。记 $K=\\bigcap_s\\ker A_s$，$I=\\sum_s \\operatorname{im}A_s$，$R=\\sum_s\\operatorname{rank}A_s$。对不变子空间 $P$，令 $\\mu(P)$ 为 $P$ 的不变直和因子 $L$（即 $P=L\\oplus U$，$L,U$ 均不变）且所有 $A_s$ 在 $L$ 上作用为零的最大维数。则：(i) 存在不变分解 $W=L\\oplus U$，满足 $L\\subseteq K$，$I\\subseteq U$，且 $\\mu(W)=\\dim L$；(ii) $\\mu(W)=\\dim K-\\dim(K\\cap I)$；(iii) $\\mu(W)\\ge\\dim W-2R$；(iv) $\\mu$ 具有可加性：若 $W=\\bigoplus_j P_j$ 为有限不变子空间直和分解，则 $\\mu(W)=\\sum_j\\mu(P_j)$；(v) 对 $W$ 的任一不可分解不变子空间直和分解，$\\mu(W)$ 等于其中为 $Z$ 的拷贝（即一维且所有 $A_s$ 作用为零）的直和因子个数。",
+          "title": "自同态族最大零作用直和因子的分裂引理",
+          "value": "对奇异作用的半群表示的张量幂，人们想知道其中平凡“零”模占多大部分。该引理把这个问题化为仅依赖核与像的纯线性代数计数，是全文的核心引擎。\n\n证明在各算子的公共核中取其与各算子像之和的交的补空间，作为零作用直和因子，并取包含像之和的补空间，使整个空间成为两者的不变直和，且在前者上作用为零。通过与任意零作用直和因子比较得到该零作用直和因子维数的最大性，从而得到公式：公共核的维数减去公共核与像之和之交的维数。由公共核的维数不小于空间维数减去各算子秩之和，以及该交的维数不超过秩之和，得到“空间维数减去秩之和的两倍”这一下界。可加性与零模拷贝的个数由该公式推出。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 67–69, 78–84",
+        "path": "README.md",
+        "prior_credit": "Stated and proved directly in this note by Haobo Ma and Wenlin Zhang. The note says the splitting principle is classical, with antecedents in McAlister (1971, Corollary 2.6) and Juteau–Mautner–Williamson (Parity sheaves, Lemma 3.1), of which the identity is a specialization.",
+        "revision": "3cb7d86c7392146743d96c444e2a18bafafc5bcb",
+        "sha256": "f55c9fb87016bd1456927cdf1550654592078d084d9fe7b0aba0c9b48959d9c2"
+      },
+      "state": "preparing",
+      "target_digest": "215a75ebed5ab25b108933fc6745a89150430c2e0facde72e07b688f31ce366f"
+    }
+  }
 }
